@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections | STYLEWITHAARA</title>
+  <meta
+    name="description"
+    content="Browse the boutique collections of STYLEWITHAARA including kurtis, kurti sets, dupattas, and sarees."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="STYLEWITHAARA home">
+        <img class="brand-logo" src="logo.png" alt="STYLEWITHAARA logo">
+        <div class="brand-copy">
+          <span class="brand-name">STYLEWITHAARA</span>
+          <span class="brand-tag">South Indian Boutique</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="collections.html" class="active">Collections</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Our collections</p>
+        <h1>Choose a collection and step into its own boutique page.</h1>
+        <p>
+          Each collection works like its own folder. Click a category to open its products on a separate page.
+        </p>
+      </section>
+
+      <section class="section category-list">
+        <div class="collection-grid">
+          <a class="collection-card folder-card" href="kurtis.html">
+            <span class="collection-index">01</span>
+            <h2>Kurtis</h2>
+            <p>Elegant silhouettes for daily wear, casual outings, and polished ethnic styling.</p>
+          </a>
+          <a class="collection-card folder-card" href="kurti-sets.html">
+            <span class="collection-index">02</span>
+            <h2>Kurti Sets</h2>
+            <p>Complete coordinated looks with charm, ease, and that boutique-finished feel.</p>
+          </a>
+          <a class="collection-card folder-card" href="dupattas.html">
+            <span class="collection-index">03</span>
+            <h2>Dupattas</h2>
+            <p>Soft layers and standout finishing touches to elevate simple looks into festive ones.</p>
+          </a>
+          <a class="collection-card folder-card" href="sarees.html">
+            <span class="collection-index">04</span>
+            <h2>Sarees</h2>
+            <p>Timeless drapes for celebrations, special moments, and women who love classic elegance.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

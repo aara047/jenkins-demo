@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kurti Sets | STYLEWITHAARA</title>
+  <meta
+    name="description"
+    content="Shop kurti sets from STYLEWITHAARA including the Chettinad Cotton Set."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="STYLEWITHAARA home">
+        <img class="brand-logo" src="logo.png" alt="STYLEWITHAARA logo">
+        <div class="brand-copy">
+          <span class="brand-name">STYLEWITHAARA</span>
+          <span class="brand-tag">South Indian Boutique</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="collections.html" class="active">Collections</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <button class="cart-button" type="button" data-cart-toggle aria-label="Open cart">
+        Cart
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Kurti Sets</p>
+        <h1>Coordinated boutique looks with a graceful South Indian touch.</h1>
+        <p>
+          Explore curated kurti sets from STYLEWITHAARA with multiple views, elegant styling, and easy order actions.
+        </p>
+      </section>
+
+      <section class="section breadcrumb-strip">
+        <a class="breadcrumb-link" href="collections.html">Back to Collections</a>
+      </section>
+
+      <section class="section products-showcase">
+        <article class="product-card" data-product-name="Chettinad Cotton Set" data-product-price="1399">
+          <div class="product-gallery" data-slider>
+            <div class="slider-track">
+              <img class="slider-image active" src="products/olive-kurti-set/1760713518188~2.jpg" alt="Chettinad Cotton Set full look">
+              <img class="slider-image" src="products/olive-kurti-set/1760713832670~2.jpg" alt="Chettinad Cotton Set closeup">
+              <img class="slider-image" src="products/olive-kurti-set/1760714236633~3.jpg" alt="Chettinad Cotton Set dupatta view">
+              <img class="slider-image" src="products/olive-kurti-set/1760714438435~2.jpg" alt="Chettinad Cotton Set front look">
+              <img class="slider-image" src="products/olive-kurti-set/1760714625604.jpg" alt="Chettinad Cotton Set neckline view">
+              <img class="slider-image" src="products/olive-kurti-set/1760714934810~2.jpg" alt="Chettinad Cotton Set draped look">
+            </div>
+
+            <div class="slider-controls">
+              <button type="button" class="slider-arrow" data-slide-dir="-1" aria-label="Previous image">&#8249;</button>
+              <button type="button" class="slider-arrow" data-slide-dir="1" aria-label="Next image">&#8250;</button>
+            </div>
+
+            <div class="slider-dots" aria-label="Product images">
+              <button type="button" class="slider-dot active" data-slide-to="0" aria-label="View image 1"></button>
+              <button type="button" class="slider-dot" data-slide-to="1" aria-label="View image 2"></button>
+              <button type="button" class="slider-dot" data-slide-to="2" aria-label="View image 3"></button>
+              <button type="button" class="slider-dot" data-slide-to="3" aria-label="View image 4"></button>
+              <button type="button" class="slider-dot" data-slide-to="4" aria-label="View image 5"></button>
+              <button type="button" class="slider-dot" data-slide-to="5" aria-label="View image 6"></button>
+            </div>
+          </div>
+
+          <div class="product-details">
+            <p class="card-kicker">Kurti Set</p>
+            <h3>Chettinad Cotton Set</h3>
+            <p class="product-price">&#8377;1,399</p>
+            <p class="product-description">
+              A 42 inch long kurti, perfect for every woman, in summer-friendly cotton with an elegant traditional look.
+            </p>
+            <ul class="product-meta">
+              <li>Category: Kurti Set</li>
+              <li>42 inch long kurti with coordinated set styling</li>
+              <li>Summer-friendly cotton with a traditional feel</li>
+            </ul>
+            <div class="product-actions">
+              <button class="button button-primary" type="button" data-add-to-cart>Add to Cart</button>
+              <button class="button button-secondary product-buy" type="button" data-buy-now>Buy Now</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <aside class="cart-drawer" data-cart-drawer aria-hidden="true">
+    <div class="cart-panel">
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Your cart</p>
+          <h2>Boutique picks</h2>
+        </div>
+        <button class="cart-close" type="button" data-cart-toggle aria-label="Close cart">&times;</button>
+      </div>
+
+      <div class="cart-items" data-cart-items>
+        <p class="cart-empty">No items added yet.</p>
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <strong data-cart-total>&#8377;0</strong>
+        </div>
+        <button class="button button-primary cart-checkout" type="button" data-cart-checkout>Checkout by Email</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
